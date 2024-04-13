@@ -1,1 +1,0 @@
-Dios es bueno
